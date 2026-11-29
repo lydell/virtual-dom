@@ -2419,7 +2419,7 @@ function _VirtualDom_toStringHelp(vNode, contentMode, cb)
 					if (!_VirtualDom_toStringHelp(vNodeTag === __2_NODE ? kid : kid.b, contentMode, cb)) return false;
 					if (contentMode === __3_PRE)
 					{
-						contentMode === __3_NORMAL;
+						contentMode = __3_NORMAL;
 					}
 				}
 				if (!cb('</' + tag + '>')) return false;
