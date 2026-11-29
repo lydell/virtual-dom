@@ -2534,6 +2534,7 @@ function _VirtualDom_toTestHelp(vNode, textCtor, nodeCtor, customCtor, markdownC
 
 		// at this point `tag` must be __2_NODE or __2_KEYED_NODE
 		default:
+			var kids = vNode.__kids;
 			var children = __List_Nil;
 			for (var i = kids.length - 1; i >= 0; i--)
 			{
